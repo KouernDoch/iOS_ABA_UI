@@ -9,9 +9,18 @@ import SwiftUI
 
 @main
 struct ABA_UIApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) var application
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomePageView()
         }
+    }
+}
+
+class AppDelegate: NSObject,UIApplicationDelegate{
+    static  let lockOrientation = UIInterfaceOrientationMask.portrait
+    
+    func application(_ application: UIApplication, supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
+        return AppDelegate.lockOrientation
     }
 }

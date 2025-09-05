@@ -8,14 +8,26 @@
 import SwiftUI
 
 struct ContentView: View {
+    @Environment(\.horizontalSizeClass) var horizontalSizeClass
+    @Environment(\.verticalSizeClass) var verticalSizeClass
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
+                    Text("Hello, SwiftUI!")
+//          if horizontalSizeClass == .compact {
+              Rectangle()
+                            .fill(Color.green)
+                            .frame(height: 100)
+//            }
+//            else {
+//                Text("Texting")
+//                  Rectangle()
+//                                .fill(Color.blue)
+//                                .frame(width: 200, height: 100)
+//            }
+         }
         .padding()
+
     }
 }
 
